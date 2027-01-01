@@ -1,5 +1,5 @@
 # -*- mode: org -*-
-* v2.5.1    UNRELEASED
+* v2.5.1    2027-01-01
 
 - For an unbound slot, ~slot-boundp~ signaled an error, instead of
   returning nil.
